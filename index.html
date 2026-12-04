@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Colorful Theme Website</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation & Theme Switcher -->
+  <header class="navbar">
+    <div class="logo">ColorWave</div>
+    <nav class="nav-links">
+      <a href="#features">Features</a>
+      <a href="#about">About</a>
+    </nav>
+    <div class="theme-switcher" aria-label="Theme Switcher">
+      <button class="theme-btn active" data-theme="sunset" title="Sunset Theme"></button>
+      <button class="theme-btn" data-theme="ocean" title="Ocean Theme"></button>
+      <button class="theme-btn" data-theme="forest" title="Forest Theme"></button>
+      <button class="theme-btn" data-theme="berry" title="Berry Theme"></button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Brighten Your Web Experience</h1>
+    <p>Click the colored circles in the top right to dynamically switch the entire website's color palette.</p>
+    <button id="cta-btn" class="primary-btn">Click for a Surprise</button>
+    <p id="message" class="hidden-msg"></p>
+  </section>
+
+  <!-- Features Grid -->
+  <section id="features" class="features">
+    <div class="card">
+      <h3>Vibrant Gradients</h3>
+      <p>Smooth CSS variables make switching between bold color schemes effortless.</p>
+    </div>
+    <div class="card">
+      <h3>Responsive Layout</h3>
+      <p>Built with Flexbox and CSS Grid so it looks great on phones, tablets, and desktops.</p>
+    </div>
+    <div class="card">
+      <h3>Clean JavaScript</h3>
+      <p>Lightweight vanilla JS handles theme memory and interactive button states.</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="about">
+    <p>Built with HTML, CSS, and JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
